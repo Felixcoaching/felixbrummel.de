@@ -1218,7 +1218,7 @@ function Footer() {
               Datenschutz
             </button>
             <a
-              href="https://www.instagram.com"
+              href="https://instagram.com/felixbrummel"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs tracking-wider uppercase transition-colors duration-300"

@@ -566,6 +566,9 @@ function PricingSection() {
               <p className="text-base" style={{ color: "rgba(222,213,200,0.7)", fontFamily: "DM Sans, sans-serif" }}>
                 90 Minuten · 1:1 · Inklusive Nachbesprechung
               </p>
+              <p className="text-sm mt-2" style={{ color: "rgba(222,213,200,0.55)", fontFamily: "DM Sans, sans-serif" }}>
+                In Münster vor Ort oder online
+              </p>
             </div>
           </FadeIn>
 
@@ -760,7 +763,7 @@ function Footer() {
               Datenschutz
             </button>
             <a
-              href="https://www.instagram.com"
+              href="https://instagram.com/felixbrummel"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs tracking-wider uppercase transition-colors duration-300"

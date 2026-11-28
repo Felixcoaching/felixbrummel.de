@@ -1,0 +1,5 @@
+# Alle Suchmaschinen und KI-Assistenten dürfen die Seite lesen.
+User-agent: *
+Allow: /
+
+Sitemap: https://felixbrummel.de/sitemap.xml

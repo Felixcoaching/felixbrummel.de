@@ -1,0 +1,8 @@
+# Jede echte Seite hat eine eigene vorab erzeugte HTML-Datei
+/breathwork-1zu1  /breathwork-1zu1/index.html  200
+/impressum  /impressum/index.html  200
+/datenschutz  /datenschutz/index.html  200
+/fuerdich  /fuerdich/index.html  200
+/linktree  /linktree/index.html  200
+# Alles andere wie bisher an die App
+/*  /index.html  200
