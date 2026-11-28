@@ -53,13 +53,13 @@ const ROUTES = [
         person,
         {
           "@type": "Service",
-          "@id": `${SITE}/breathwork-1zu1#service`,
+          "@id": `${SITE}/breathwork-1zu1/#service`,
           name: "1:1 Breathwork Session",
           description: "Geführte 1:1 Breathwork Journey, 90 Minuten, inklusive Nachbesprechung. Vor Ort in Münster oder online.",
           areaServed: { "@type": "City", name: "Münster" },
-          url: `${SITE}/breathwork-1zu1`,
+          url: `${SITE}/breathwork-1zu1/`,
           provider: { "@id": `${SITE}/#felix` },
-          offers: { "@type": "Offer", price: "180", priceCurrency: "EUR", url: `${SITE}/breathwork-1zu1` },
+          offers: { "@type": "Offer", price: "180", priceCurrency: "EUR", url: `${SITE}/breathwork-1zu1/` },
         },
       ],
     },
@@ -92,7 +92,8 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g
 const template = fs.readFileSync(path.join(PUBLIC, "index.html"), "utf-8");
 
 function build(route) {
-  const url = route.path === "/" ? `${SITE}/` : `${SITE}${route.path}`;
+  // Netlify liefert Unterseiten mit Schrägstrich am Ende aus, daher steht er auch im Canonical
+  const url = route.path === "/" ? `${SITE}/` : `${SITE}${route.path}/`;
   const head = [
     `<link rel="canonical" href="${url}" />`,
     route.noindex ? `<meta name="robots" content="noindex, nofollow" />` : "",
